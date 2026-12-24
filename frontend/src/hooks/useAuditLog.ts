@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 import { useState, useCallback, useEffect } from "react";
 
 export interface AuditEntry {
